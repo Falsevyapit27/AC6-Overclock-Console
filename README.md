@@ -159,4 +159,4 @@ SOFTWARE.
 ---
 
 We hope this suite becomes as indispensable for you as a responsive trigger finger. Remember: the game is the canvas, and NOCDF is the brush. Customize your masterpiece, pilot.
-                                                       
+                                                        
